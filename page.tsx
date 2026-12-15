@@ -1,0 +1,5 @@
+import { PLANS } from "@/lib/plans";
+
+export default function SettingsPage() {
+  return <div className="max-w-4xl"><p className="eyebrow">Conta e assinatura</p><h1 className="mt-2 text-3xl font-bold">Configurações</h1><section className="surface mt-7 p-6"><h2 className="font-semibold">Plano da plataforma</h2><p className="mt-2 text-sm text-slate-500">O plano Gratuito está habilitado nesta versão inicial.</p><div className="mt-5 grid gap-4 md:grid-cols-3">{PLANS.map((plan) => <div key={plan.key} className="rounded-xl border border-slate-200 p-4"><p className="font-semibold">{plan.name}</p><p className="mt-2 text-xl font-bold">{plan.priceLabel}</p><p className="mt-2 text-xs text-slate-500">{plan.enabled ? "Disponível para contratação." : "Ainda não disponível."}</p></div>)}</div></section><section className="surface mt-5 p-6"><h2 className="font-semibold">Pagamentos</h2><p className="mt-2 text-sm text-slate-500">Integração financeira desativada. Nenhuma cobrança real será processada nesta versão.</p><span className="mt-3 inline-flex rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-700">Modo de desenvolvimento</span></section></div>;
+}
