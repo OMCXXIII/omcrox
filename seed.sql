@@ -1,0 +1,3 @@
+-- Optional local development seed.
+-- Run only in a disposable development project.
+-- The first tenant should be created through the authenticated onboarding flow.
